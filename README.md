@@ -5,4 +5,4 @@ Hey 👋 I'm Deepchand Jayswal
 
 **Tech:**  • Node.js • React • TypeScript • JavaScript •  Express.js • PostgreSQL • MongoDB
 
-Currently Exploring: LangChain • LangGraph • RAG • LLM Integration • Prompt Engineering • Distributed Systems • Cloud Technologies
+**Currently Exploring:** LangChain • LangGraph • RAG • LLM Integration • Prompt Engineering • Distributed Systems • Cloud Technologies
